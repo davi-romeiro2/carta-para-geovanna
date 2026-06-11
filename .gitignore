@@ -1,0 +1,20 @@
+# SO / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# editores
+.vscode/
+.idea/
+*.code-workspace
+
+# node (se vier a usar build tools)
+node_modules/
+package-lock.json
+
+# logs
+*.log
+npm-debug.log*

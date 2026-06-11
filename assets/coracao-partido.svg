@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="heartGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"  stop-color="#a32639"/>
+      <stop offset="100%" stop-color="#6b1622"/>
+    </linearGradient>
+    <linearGradient id="crackGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#f0e6d2"/>
+      <stop offset="100%" stop-color="#c9a96a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sombra suave atrás do coração -->
+  <ellipse cx="100" cy="178" rx="55" ry="6" fill="#000" opacity="0.15"/>
+
+  <!-- lado ESQUERDO do coração (afastado da rachadura) -->
+  <g transform="translate(-14,0)">
+    <path d="M 100 168
+             C 100 168, 32 130, 32 80
+             C 32 56, 50 40, 70 40
+             C 86 40, 96 50, 100 62
+             Z"
+          fill="url(#heartGrad)" stroke="#3a0a13" stroke-width="2"/>
+  </g>
+
+  <!-- lado DIREITO do coração (afastado da rachadura) -->
+  <g transform="translate(14,0)">
+    <path d="M 100 168
+             C 100 168, 168 130, 168 80
+             C 168 56, 150 40, 130 40
+             C 114 40, 104 50, 100 62
+             Z"
+          fill="url(#heartGrad)" stroke="#3a0a13" stroke-width="2"/>
+  </g>
+
+  <!-- brilho interno nas laterais (dá profundidade) -->
+  <path d="M 55 70 Q 50 95, 60 130" stroke="#c94860" stroke-width="3" fill="none" opacity="0.5"/>
+  <path d="M 145 70 Q 150 95, 140 130" stroke="#c94860" stroke-width="3" fill="none" opacity="0.5"/>
+
+  <!-- RACHADURA central (zigzag, com brilho dourado) -->
+  <path d="M 100 55
+           L 96 70
+           L 103 85
+           L 95 100
+           L 104 115
+           L 96 130
+           L 100 145"
+        stroke="url(#crackGlow)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- fragmentos saindo da rachadura -->
+  <polygon points="103,85 108,82 106,90"   fill="#c9a96a" opacity="0.9"/>
+  <polygon points="95,100 90,103 93,108"   fill="#c9a96a" opacity="0.9"/>
+  <polygon points="104,115 110,118 106,123" fill="#c9a96a" opacity="0.9"/>
+  <polygon points="96,130 92,134 98,135"   fill="#c9a96a" opacity="0.9"/>
+
+  <!-- estalinhas de dor (pequenas linhas brancas) -->
+  <line x1="75"  y1="55"  x2="65"  y2="50"  stroke="#f0e6d2" stroke-width="1.5" opacity="0.7" stroke-linecap="round"/>
+  <line x1="68"  y1="68"  x2="58"  y2="68"  stroke="#f0e6d2" stroke-width="1.5" opacity="0.7" stroke-linecap="round"/>
+  <line x1="125" y1="55"  x2="135" y2="50"  stroke="#f0e6d2" stroke-width="1.5" opacity="0.7" stroke-linecap="round"/>
+  <line x1="132" y1="68"  x2="142" y2="68"  stroke="#f0e6d2" stroke-width="1.5" opacity="0.7" stroke-linecap="round"/>
+  <line x1="80"  y1="40"  x2="78"  y2="30"  stroke="#f0e6d2" stroke-width="1.5" opacity="0.6" stroke-linecap="round"/>
+  <line x1="120" y1="40"  x2="122" y2="30"  stroke="#f0e6d2" stroke-width="1.5" opacity="0.6" stroke-linecap="round"/>
+</svg>
